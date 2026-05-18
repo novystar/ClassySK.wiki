@@ -41,3 +41,5 @@ class banEntry:
     
 ```
 Think of private fields as a nice middle ground between {_local} and {-memory} variables, where you can be sure that other code won't interfere with yours but you're still able to store things persistently.
+
+[[Next Page|Tutorials: Static vs Non-static]]
