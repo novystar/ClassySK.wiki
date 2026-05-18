@@ -28,7 +28,7 @@ add player to {_team}::members
 If we tried to insert the incorrect type (e.g. a number) into this field, it would throw a runtime warning. This is because unlike similar addons, ClassySK evaluates the field at runtime making no attempt to ensure type safety at parse time. This was an intentional design decision to give users more freedom, but it means you should be more careful.
 <br>
 
-You can assign a default value to the field meaning if it hasn't yet been changed, it will fallback to said value rather than \<none\>
+You can assign a default value to the field like this:
 ```vb
 class example:
     field counter = 1
