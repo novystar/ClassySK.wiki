@@ -15,6 +15,7 @@ set {_example} to new instance of example
 {_example}::helloWorld()
 set {_balance} to {_example}::getBalance(player)
 ```
+<br>
 
 ### Private/Public Access
 
