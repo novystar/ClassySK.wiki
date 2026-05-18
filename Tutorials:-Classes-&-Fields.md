@@ -34,4 +34,4 @@ class example:
     field counter = 1
 ```
 
-[Next Page|[Tutorials: Methods & Access Modifiers]]
+[[Next Page|Tutorials: Methods & Access Modifiers]]
