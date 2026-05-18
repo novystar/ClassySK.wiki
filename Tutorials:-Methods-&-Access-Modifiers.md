@@ -28,8 +28,7 @@ class Example:
         broadcast "i can only be accessed internally!"
 ```
 
-This brings us onto the ``instance`` expression, this refers to the current class instance and can only be used in methods. It can be used to access fields and methods from the same instance.
-
+This brings us onto the ``instance`` expression; it's only available in methods and refers to the current class instance from whatever method is running it. This means your code may behave differently depending on what instance is running it.
 ```vb
 class banEntry:
     private field dateIssued: date
