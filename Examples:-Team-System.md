@@ -21,11 +21,11 @@ class team:
 
 	method addMember(p: player):
 		add {_p} to instance::members
-		set {_p}'s prefix to "&7[%instance::teamColor%%instance::name%&7] %instance::teamColor%"
+		set prefix of {_p} to "&7[%instance::teamColor%%instance::name%&7] %instance::teamColor%"
 
 	method removeMember(p: player):
 		remove {_p} from instance::members
-		reset {_p}'s prefix
+		reset prefix of {_p}
 
 	method getMembers(p: player) :: players:
 		return instance::members
