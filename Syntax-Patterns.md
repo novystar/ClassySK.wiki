@@ -17,7 +17,7 @@ Field Access
 
 Method Definition
 ```ts
-[private] [static] method <name>(<args>) [(::|returns) %type%]
+[private] [static] method <name>(<args>) [(::|returns) %type%]:
 ```
 Method Access
 ```ts
