@@ -1,5 +1,5 @@
 ### What is a class?
-It's best described a special structure that has it's own values and functions. You can make multiple instances of a class, each with its own data. Or simply use it for organization by referring to it in the ``static`` context.
+It's best described a special structure that has it's own values and functions. You can make multiple instances of a class, each with its own data. Or simply use it for organization by referring to it in the ``static`` context (more on this later).
 
 ```vb
 class exampleClass:
