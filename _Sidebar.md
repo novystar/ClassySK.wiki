@@ -3,4 +3,4 @@
 - [[Tutorial: Methods & Access Modifiers]]
 
 **Examples**
-+ [[Example: Team System]]
++ [[Examples: Team System]]
