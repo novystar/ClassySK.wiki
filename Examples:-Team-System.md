@@ -1,12 +1,9 @@
 ```vb
-class team:
+class Team:
 	field teamColor: string
 	field name: string
-
 	private field members: players
-
 	static field teams: classes
-	static field meow: integer = 1
 
 	static method createTeam(name: string, color: string) :: class:
 		set {_newTeam} to new instance of team
@@ -24,9 +21,11 @@ class team:
 
 	method addMember(p: player):
 		add {_p} to instance::members
+		set {_p}'s prefix to "&7[%instance::teamColor%%instance::name%&7] %instance::teamColor%"
 
 	method removeMember(p: player):
 		remove {_p} from instance::members
+		reset {_p}'s prefix
 
 	method getMembers(p: player) :: players:
 		return instance::members
