@@ -1,5 +1,5 @@
 ### What is a class?
-It's best described a special structure that has it's own values and functions. You can make multiple instances of a class, each with its own data. Or simply use it for organization by referring to it in the ``static`` context (more on this later).
+It's a kind of structure that holds it's own values and functions. You can make multiple instances of a class, each with its own data. Or simply use it for organization by referring to it in the ``static`` context (more on this later).
 
 ```vb
 class exampleClass:
@@ -25,7 +25,7 @@ Now we can access the field like this:
 ```vb
 add player to {_team}::members
 ```
-If we tried to insert the incorrect type (e.g. a number) into this field, it would throw a runtime warning. This is because unlike similar addons, ClassySK evaluates the field at runtime making no attempt to ensure type safety at parse time. This was an intentional design decision to give users more freedom but it means you should be more careful.
+If we tried to insert the incorrect type (e.g. a number) into this field, it would throw a runtime warning. This is because the field is evaluated at runtime making no attempt to ensure type safety at parse time. This was an design decision to give users more freedom but it means you should be more careful.
 <br>
 
 You can assign a default value to the field like this:
