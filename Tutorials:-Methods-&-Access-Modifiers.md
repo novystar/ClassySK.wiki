@@ -41,4 +41,4 @@ class banEntry:
         return false
     
 ```
-Access modifiers are most useful when writing apis. Private fields are nice middle ground between {_local} and {-memory} variables, where you can be sure that other code won't interfere with yours but you're still able to store things persistently.
+Think of private fields are nice middle ground between {_local} and {-memory} variables, where you can be sure that other code won't interfere with yours but you're still able to store things persistently.
