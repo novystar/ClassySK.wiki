@@ -25,7 +25,7 @@ Now we can access the field like this:
 ```vb
 add player to {_team}::members
 ```
-If we tried to insert the incorrect type (e.g. a number) into this field, it would throw a runtime warning. This is because the field is evaluated at runtime making no attempt to ensure type safety at parse time. This was an design decision to give users more freedom but it means you should be more careful.
+If we try to insert the incorrect type (e.g. a number) into this field, it would throw a runtime warning. This is because the field is evaluated at runtime making no attempt to ensure type safety at parse time. This was an design decision to give users more freedom but it means you should be more careful.
 <br>
 
 You can assign a default value to the field like this:
