@@ -1,3 +1,4 @@
 ### Tutorials
-- [[Tutorial: Classes & Fields]]
-- [[Tutorial: Methods & Access Modifiers]]
+[[Tutorial: Classes & Fields]]
+<br>
+[[Tutorial: Methods & Access Modifiers]]
