@@ -1,5 +1,5 @@
 ```vb
-class Team:
+class team:
 	field teamColor: string
 	field name: string
 	private field members: players
