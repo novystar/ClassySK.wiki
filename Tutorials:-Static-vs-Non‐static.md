@@ -6,8 +6,7 @@ class example:
     static method exampleMethod():
         broadcast "i dont belong to any instance!"
 ```
-To access a static field/method you need to refer to the class directly, as they are not accessible from any particular instance.
-To retrieve the static version of a class you can use the ``[<class>]`` expression
+To access a static field/method you need to refer to the class directly, as they are not accessible from any particular instance. To do this, you can use the ``[<class>]`` expression
 
 ```vb
 set [example]::exampleField to 1
