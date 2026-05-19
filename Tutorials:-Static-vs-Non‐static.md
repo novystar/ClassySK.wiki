@@ -13,7 +13,7 @@ To retrieve the static version of a class you can use the ``[<class>]`` expressi
 set [example]::exampleField to 1
 [example]::exampleMethod()
 ```
-Static fields/methods may also be private, and to refer from it inside the class you use the [class name], not instance expression.
+Static fields/methods may also be private, and to refer from it inside the class you can either use the ``[class name]`` or ``instance`` expression, as instance technically refers to the static instance of the class. However it's best practice to use the former to avoid confusion
 ```vb
 class example:
     private static field exampleField: string
