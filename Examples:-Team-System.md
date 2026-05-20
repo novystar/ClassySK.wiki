@@ -10,12 +10,12 @@ class team:
 
 		set {_newTeam}::name to {_name}
 		set {_newTeam}::teamColor to {_color}
-		add {_newTeam} to [team]::teams
+		add {_newTeam} to team::teams
 
 		return {_newTeam}
 
 	static method getTeam(name: string) :: class:
-		loop [team]::teams:
+		loop team::teams:
 			if loop-value::name is {_name}:
 				return loop-value
 
