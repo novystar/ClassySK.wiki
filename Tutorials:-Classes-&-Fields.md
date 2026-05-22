@@ -32,7 +32,7 @@ If we try to insert the incorrect type (e.g. a number) into this field, it would
 You can assign a default value to the field like this:
 ```vb
 class example:
-    field counter = 1
+    field counter: integer = 1
 ```
 
 [[Next Page|Tutorials: Methods & Access Modifiers]]
