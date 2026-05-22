@@ -23,6 +23,7 @@ class team:
 
 Now we can access the field like this:
 ```vb
+set {_team} to new instance of team
 add player to {_team}::members
 ```
 If we try to insert the incorrect type (e.g. a number) into this field, it would throw a runtime warning. This is because the field is evaluated at runtime making no attempt to ensure type safety at parse time. This was a design decision to give users more freedom but it means you should be more careful.
