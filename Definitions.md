@@ -1,3 +1,0 @@
-- ``abstract class`` refers to the non-instance version of the class (not to be confused with java abstract classes)
-- ``static`` is a keyword that means a method/field lives on the non-instance (abstract) version of the class
-- ``instance`` refers to a particular instance of a class, of which there can be many
