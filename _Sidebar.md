@@ -1,7 +1,6 @@
 **Wiki**
 - [[Home]]
 - [[Syntax Patterns]]
-- [[Definitions]]
 
 **Tutorials**
 - [[Tutorials: Classes & Fields]]
