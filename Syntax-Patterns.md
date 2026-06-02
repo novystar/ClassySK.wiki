@@ -7,21 +7,23 @@ class <name>:
 
 Field Definition
 ```ts
-[private] [static] field <name>: %type% [= %objects%]
+(public|private) [static] <name>: %type% [= %objects%]
 ```
 Field Access 
 ```ts
 %class%::<name>
+<class>::<name>
 ```
 <br>
 
 Method Definition
 ```ts
-[private] [static] method <name>(<args>) [(::|returns) %type%]:
+(public|private) [static] <name>(<args>) [(::|returns) %type%]:
 ```
 Method Access
 ```ts
 %class%::<name>(<args>)
+<class>::<name>(<args>)
 ```
 <br>
 
@@ -36,4 +38,9 @@ This Class Instance
 ```ts
 [this] instance
 ```
+<br>
 
+Abstract class instance
+```ts
+abstract instance of [class] <class>
+```
