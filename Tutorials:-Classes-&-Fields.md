@@ -10,7 +10,6 @@ You can create an instance of a class like this:
 ```vb
 set {_myInstance} to new instance of exampleClass
 ```
-<br>
 
 ### Fields?
 Fields are part of the class and can hold data, they accept a specified type and can optionally hold default values.
@@ -18,8 +17,9 @@ Here is an example of a field
 
 ```vb
 class team:
-    field members: players
+    public members: players
 ```
+The ``public`` modifier means we can access this field from anywhere (more on this later).
 
 Now we can access the field like this:
 ```vb
@@ -32,7 +32,7 @@ If we try to insert the incorrect type (e.g. a number) into this field, it would
 You can assign a default value to the field like this:
 ```vb
 class example:
-    field counter: integer = 1
+   public counter: integer = 1
 ```
 
 [[Next Page|Tutorials: Methods & Access Modifiers]]
