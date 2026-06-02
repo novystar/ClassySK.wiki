@@ -2,10 +2,10 @@
 A method is a function that is class-specific, the signature is identical to skript functions.
 ```vb
 class example:
-    method helloWorld():
+    public helloWorld():
         broadcast "hello world"
 
-    method getBalance(p: player) :: number:
+    public getBalance(p: player) :: number:
         return balance of {_p}
 ```
 Calling methods:
@@ -19,23 +19,23 @@ set {_balance} to {_example}::getBalance(player)
 
 ### Private/Public Access
 
-By default, methods and fields are public meaning they can be accessed from anywhere as long as there is an instance available. You can prefix methods and fields with the ``private`` modifier to restrict their access to only within the same class.
+Public means they can be accessed from anywhere as long as there is an instance available. You can prefix methods and fields with the ``private`` modifier to restrict their access to only within the same class.
 
 ```vb
 class Example:
-    private field exampleField: boolean = false
+    private exampleField: boolean = false
 
-    private method exampleMethod():
+    private exampleMethod():
         broadcast "i can only be accessed internally!"
 ```
 
 This brings us onto the ``instance`` expression; it's only available in methods and refers to the current class instance from whatever method is running it. This means your code may behave differently depending on what instance is running it.
 ```vb
 class banEntry:
-    private field dateIssued: date
-    private field duration: timespan
+    private dateIssued: date
+    private duration: timespan
 
-    method isActive() :: boolean:
+    public isActive() :: boolean:
         if time since instance::dateIssued < instance::duration:
             return true
         return false
