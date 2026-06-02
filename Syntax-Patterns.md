@@ -40,7 +40,7 @@ This Class Instance
 ```
 <br>
 
-Abstract class instance
+Static instance of class
 ```ts
-abstract instance of [class] <name>
+(static|abstract) instance of [class] <name>
 ```
