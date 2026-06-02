@@ -2,8 +2,8 @@ To interact with our classes so far we have needed to create an instance of it f
 
 ```vb
 class example:
-    static field exampleField: number
-    static method exampleMethod():
+    public static exampleField: number
+    public static exampleMethod():
         broadcast "i dont belong to any instance!"
 ```
 To access a static field/method you need to refer to the class directly, as they are not accessible from any particular instance. Since static access is literal, the full method is evaluated at parse time, just like a function would.
@@ -15,7 +15,7 @@ example::exampleMethod()
 Static fields/methods may also be private; the instance expression does not apply here so we use the class name.
 ```vb
 class example:
-    private static field exampleField: string
-    static method set(value: string):
+    private static exampleField: string
+    public static set(value: string):
         set example::exampleField to {_value}
 ```
