@@ -42,5 +42,5 @@ This Class Instance
 
 Abstract class instance
 ```ts
-abstract instance of [class] <class>
+abstract instance of [class] <name>
 ```
