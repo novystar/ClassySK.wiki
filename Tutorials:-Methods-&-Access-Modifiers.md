@@ -1,7 +1,7 @@
 ### Methods
 A method is a function that is class-specific, the signature is identical to skript functions.
 ```vb
-class example:
+class Example:
     public helloWorld():
         broadcast "hello world"
 
@@ -10,7 +10,7 @@ class example:
 ```
 Calling methods:
 ```vb
-set {_example} to new instance of example
+set {_example} to new instance of Example
 
 {_example}::helloWorld()
 set {_balance} to {_example}::getBalance(player)
@@ -31,7 +31,7 @@ class Example:
 
 This brings us onto the ``instance`` expression; it's only available in methods and refers to the current class instance from whatever method is running it. This means your code may behave differently depending on what instance is running it.
 ```vb
-class banEntry:
+class BanEntry:
     private dateIssued: date
     private duration: timespan
 
