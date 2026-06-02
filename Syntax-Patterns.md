@@ -1,7 +1,7 @@
 ## Syntax Patterns
 Class Definition
 ```ts
-class <name>:
+class <Name>:
 ```
 <br>
 
@@ -12,7 +12,7 @@ Field Definition
 Field Access 
 ```ts
 %class%::<name>
-<class>::<name>
+<Class>::<name>
 ```
 <br>
 
@@ -23,14 +23,14 @@ Method Definition
 Method Access
 ```ts
 %class%::<name>(<args>)
-<class>::<name>(<args>)
+<Class>::<name>(<args>)
 ```
 <br>
 
 New Class Instance
 ```ts
 new [instance of [class]] %abstract class%
-new instance of [class] <name>
+new instance of [class] <Name>
 ```
 <br>
 
@@ -42,5 +42,5 @@ This Class Instance
 
 Static instance of class
 ```ts
-(static|abstract) instance of [class] <name>
+(static|abstract) instance of [class] <Name>
 ```
