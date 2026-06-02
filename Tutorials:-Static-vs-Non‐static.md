@@ -16,6 +16,6 @@ Static fields/methods may also be private; the instance expression does not appl
 ```vb
 class example:
     private static exampleField: string
-    public static set(value: string):
+    public static setField(value: string):
         set example::exampleField to {_value}
 ```
