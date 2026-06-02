@@ -1,10 +1,4 @@
-**Wiki**
-- [[Syntax Patterns]]
+Welcome to the ClassySK wiki! <br>
+*Check the sidebar for examples and tutorial pages*
 
-**Tutorials**
-- [[Tutorials: Classes & Fields]]
-- [[Tutorials: Methods & Access Modifiers]]
-- [[Tutorials: Static vs Non-static|Tutorials:-Static-vs-Non‐static]]
-
-**Examples**
-+ [[Examples: Team System]]
+\- 🐇
