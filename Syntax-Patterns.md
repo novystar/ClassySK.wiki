@@ -44,3 +44,10 @@ Static instance of class
 ```ts
 (static|abstract) instance of [class] <Name>
 ```
+<br>
+
+Check class instance type
+```ts
+%class% [is|isn[']t|is not] [a[n]] instance of [class] <Name>
+%class% [is|isn[']t|is not] [a[n]] instance of [class] %abstract class%
+```
