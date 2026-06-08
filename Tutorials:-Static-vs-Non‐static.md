@@ -1,4 +1,4 @@
-To interact with our classes so far we have needed to create an instance of it first. It's also possible to create methods and fields that are independent of any instance using the ``static`` modifier.
+To interact with our classes so far we have needed to create an instance of it first. It's also possible to create methods and fields that are independent of any instance, similar to a global variable, using the ``static`` modifier.
 
 ```vb
 class Example:
