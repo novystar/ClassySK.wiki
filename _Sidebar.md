@@ -1,6 +1,7 @@
 **Wiki**
 - [[Home]]
 - [[Syntax Patterns]]
+- [[Class Options]]
 
 **Tutorials**
 - [[Tutorials: Classes & Fields]]
