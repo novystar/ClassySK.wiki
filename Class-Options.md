@@ -1,4 +1,4 @@
-You can change certain rules & behaviors about a certain class using the ``options`` section
+You can change certain rules & behaviors about a class using the ``options`` section
 
 ```ts
 class Example:
