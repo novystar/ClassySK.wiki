@@ -10,6 +10,7 @@ class Example:
 ---
 
 ``storable`` When set to ``false``, variables containing instances of this class will not be saved. (``true`` by default)
+##### If you attempt to store a class instance that is marked as not storable an exception will be thrown, this is not a bug please do not report it. (Use {-memory} variables to avoid this)
 
 ---
 
