@@ -36,13 +36,14 @@ new instance of [class] <Name>
 
 This Class Instance
 ```ts
-[this] instance
+self
+this instance
 ```
 <br>
 
 Static instance of class
 ```ts
-(static|abstract) instance of [class] <Name>
+static instance of [class] <Name>
 ```
 <br>
 
