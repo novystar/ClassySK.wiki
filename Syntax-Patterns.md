@@ -11,7 +11,7 @@ Field Definition
 ```
 Field Access 
 ```ts
-%class%::<name>
+%class instance%::<name>
 <Class>::<name>
 ```
 <br>
@@ -22,14 +22,14 @@ Method Definition
 ```
 Method Access
 ```ts
-%class%::<name>(<args>)
+%class instance%::<name>(<args>)
 <Class>::<name>(<args>)
 ```
 <br>
 
 New Class Instance
 ```ts
-new [instance of [class]] %abstract class%
+new [instance of [class]] %class%
 new instance of [class] <Name>
 ```
 <br>
@@ -50,5 +50,5 @@ static instance of [class] <Name>
 Check class instance type
 ```ts
 %class% [is|isn[']t|is not] [a[n]] instance of [class] <Name>
-%class% [is|isn[']t|is not] [a[n]] instance of [class] %abstract class%
+%class% [is|isn[']t|is not] [a[n]] instance of [class] %class%
 ```
