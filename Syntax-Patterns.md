@@ -50,5 +50,5 @@ static instance of [class] <Name>
 Check class instance type
 ```ts
 %class instance% [is|isn[']t|is not] [a[n]] instance of [class] <Name>
-%class instance % [is|isn[']t|is not] [a[n]] instance of [class] %class%
+%class instance% [is|isn[']t|is not] [a[n]] instance of [class] %class%
 ```
