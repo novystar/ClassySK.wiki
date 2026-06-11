@@ -20,18 +20,18 @@ class Team:
 				return loop-value
 
 	public addMember(p: player):
-		add {_p} to instance::members
-		set prefix of {_p} to "&7[%instance::teamColor%%instance::name%&7] %instance::teamColor%"
+		add {_p} to self::members
+		set prefix of {_p} to "&7[%self::teamColor%%self::name%&7] %self::teamColor%"
 
 	public removeMember(p: player):
-		remove {_p} from instance::members
+		remove {_p} from self::members
 		reset prefix of {_p}
 
 	public getMembers(p: player) :: players:
-		return instance::members
+		return self::members
 
 	public isMember(p: player) :: boolean:
-		if instance::members contains {_p}:
+		if self::members contains {_p}:
 			return true
 		return false
 ```
