@@ -5,7 +5,7 @@ class Team:
 	private members: players
 	public static teams: class instances
 
-	public static createTeam(name: string, color: string) :: class:
+	public static createTeam(name: string, color: string) :: class instance:
 		set {_newTeam} to new instance of Team 
 
 		set {_newTeam}::name to {_name}
@@ -14,7 +14,7 @@ class Team:
 
 		return {_newTeam}
 
-	public static getTeam(name: string) :: class:
+	public static getTeam(name: string) :: class instance:
 		loop Team::teams:
 			if loop-value::name is {_name}:
 				return loop-value
