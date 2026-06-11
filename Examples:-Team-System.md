@@ -3,7 +3,7 @@ class Team:
 	public teamColor: string
 	public name: string
 	private members: players
-	public static teams: classes
+	public static teams: class instances
 
 	public static createTeam(name: string, color: string) :: class:
 		set {_newTeam} to new instance of Team 
