@@ -24,7 +24,7 @@ class Example:
 - ``false`` instances can only be created inside methods of that class
 
 ---
-``private access on create`` Defines whether private fields can be set in a constructor section, outside of the class:
+``private access on create`` Defines if private fields can be set in a constructor section from outside of the class:
 - ``true`` The private access modifier is ignored when defining fields of a new instance
 - ``false (default)`` Private fields cannot be set in constructors outside of the class
 
