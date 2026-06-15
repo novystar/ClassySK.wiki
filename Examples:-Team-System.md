@@ -1,5 +1,8 @@
 ```vb
 class Team:
+	options:
+		external creation: false
+
 	public teamColor: string
 	public name: string
 	private members: players
