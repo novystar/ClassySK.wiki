@@ -6,15 +6,15 @@ class Team:
 	public teamColor: string
 	public name: string
 	private members: players
+
 	public static teams: class instances
 
 	public static createTeam(name: string, color: string) :: class instance:
-		set {_newTeam} to new instance of Team 
+		set {_newTeam} to new instance of Team:
+			name: {_name}
+			teamColor: {_color}
 
-		set {_newTeam}::name to {_name}
-		set {_newTeam}::teamColor to {_color}
 		add {_newTeam} to Team::teams
-
 		return {_newTeam}
 
 	public static getTeam(name: string) :: class instance:
