@@ -12,7 +12,7 @@ To access a static field/method you need to refer to the class directly as they 
 set Example::exampleField to 1
 Example::exampleMethod()
 ```
-Static fields/methods may also be private; the instance expression does not apply here so we use the class name.
+Static fields/methods may also be private; the ``self`` expression does not apply here so we use the class name.
 ```vb
 class Example:
     private static exampleField: string
