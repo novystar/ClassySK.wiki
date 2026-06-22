@@ -1,5 +1,5 @@
 ### Methods
-A method is a function that is class-specific, the signature is identical to skript functions.
+A method is a function that is class-specific, the signature is pretty much identical to skript functions.
 ```vb
 class Example:
     public helloWorld():
