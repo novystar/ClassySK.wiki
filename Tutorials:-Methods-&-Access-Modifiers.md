@@ -19,7 +19,7 @@ set {_balance} to {_example}::getBalance(player)
 
 ### Private/Public Access
 
-Public means something can be accessed from anywhere as long as there is an instance available. You can prefix methods and fields with the ``private`` modifier to restrict their access to only within the same class.
+Public means something can be accessed from anywhere as long as there is an instance available. You can also prefix methods and fields with the ``private`` modifier to restrict their access to only within the same class.
 
 ```vb
 class Example:
