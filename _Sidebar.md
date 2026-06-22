@@ -1,6 +1,5 @@
 **Wiki**
 - [[Home]]
-- [[Syntax Patterns]]
 - [[Class Options]]
 
 **Tutorials**
