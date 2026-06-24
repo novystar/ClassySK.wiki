@@ -15,5 +15,5 @@ class PlayerStats:
         return {_levelXP} - mod(self::xp, {_levelXP})
 
     public getLevel() :: number:
-        return floor(self::xp / PlayerStats::levelXP)
+        return 1 + floor(self::xp / PlayerStats::levelXP)
 ```
