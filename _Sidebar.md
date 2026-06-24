@@ -8,4 +8,5 @@
 - [[Tutorials: Static vs Non-static|Tutorials:-Static-vs-Non‐static]]
 
 **Examples**
-+ [[Examples: Team System]]
+- [[Examples: PlayerStats]]
+- [[Examples: Team System]]
