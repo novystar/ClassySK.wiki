@@ -1,4 +1,4 @@
-A team object that keeps a registry of its own instances and auto updates the display prefix of new members
+A team class that keeps a registry of its own instances and auto updates the display prefix of new members
 ```vb
 class Team:
 	options:
