@@ -1,15 +1,16 @@
 ### What is a class?
-It's a kind of structure that holds it's own values and functions. You can make multiple instances of a class, each with its own data. Or simply use it for organization by referring to it in the ``static`` context (more on this later).
+It's a kind of structure that holds it's own values and functions. You can make multiple instances of a class, each with its own data.
 
 ```vb
 class ExampleClass:
     # still explaining
 ```
 
-You can create an instance of a class like this:
+Creating an instance of a class
 ```vb
 set {_myInstance} to new instance of ExampleClass
 ```
+<br>
 
 > [!IMPORTANT]
 > Class names **must** be written in ``TitleCase`` when referenced in any syntax
@@ -29,7 +30,8 @@ Now we can access the field like this:
 set {_team} to new instance of Team
 add player to {_team}::members
 ```
-If we try to insert the incorrect type (e.g. a number) into this field, it would throw a runtime error. This is because the field is evaluated at runtime making no attempt to ensure type safety at parse time. This was a design decision to give users more freedom but it means you should be more careful.
+> [!NOTE]
+> If we try to insert the incorrect type (e.g. a number) into this field, it would throw a runtime error. This is because the field is evaluated at runtime making no attempt to ensure type safety at parse time. This was a design decision to give users more freedom but it means you should be more careful.
 <br>
 
 You can assign a default value to the field like this:
