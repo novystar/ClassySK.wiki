@@ -10,7 +10,9 @@ You can create an instance of a class like this:
 ```vb
 set {_myInstance} to new instance of ExampleClass
 ```
-(note that class names must be written in TitleCase)
+
+> [!IMPORTANT]
+> Class names **must** be written in ``TitleCase`` when referenced in any syntax
 
 ### Fields?
 Fields are part of the class and can hold data, they accept a specified type and can optionally hold default values.
