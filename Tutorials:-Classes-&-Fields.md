@@ -30,11 +30,8 @@ Now we can access the field like this:
 set {_team} to new instance of Team
 add player to {_team}::members
 ```
-> [!NOTE]
-> If we try to insert the incorrect type (e.g. a number) into this field, it would throw a runtime error. This is because the field is evaluated at runtime making no attempt to ensure type safety at parse time. This was a design decision to give users more freedom but it means you should be more careful.
-<br>
 
-You can assign a default value to the field like this:
+We can also assign a default value to the field like this:
 ```vb
 class Example:
    public counter: integer = 1
