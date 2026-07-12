@@ -26,6 +26,7 @@ Class hints are designed to help with this. You can optionally include the targe
 ```vb
 return {_gen}<RandomGenerator>::getRandom()
 ```
+This also works as an implicit type check, aborting the method call and producing a runtime error if the given instance doesn't match
 <br>
 
 You can also do the opposite by leaving the class name empty to bypass the signature guessing stage and force runtime validation. This behavior is intended to help with debugging, since it assures consistent behavior and direct field access when the instance signature doesn't match the class.
