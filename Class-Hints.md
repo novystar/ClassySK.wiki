@@ -19,6 +19,7 @@ As a skripter you can easily tell what ``{_gen}`` is supposed to be, since you j
 
 In practice, the addon tries it's best to work out what method it should be targeting, and should play nice in most cases. But in the event that you have identical method signatures across multiple classes, it can't know for certain what type and plurality to report so it falls back on safe values which dont play well with many expressions.
 <br>
+
 #
 
 Class hints are designed to help with this, you can optionally include the target class name to hint to the parser what class it should be checking.
