@@ -20,6 +20,3 @@ class Example:
 ``private access on create`` Defines if private fields can be set in a constructor section from outside of the class:
 - ``true`` The private access modifier is ignored when defining fields of a new instance
 - ``false (default)`` Private fields cannot be set in constructors outside of the class
-
-#
-``suppress runtime errors`` Runtime errors from method/field access on that class are suppressed (``false`` by default)
