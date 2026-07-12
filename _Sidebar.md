@@ -1,7 +1,5 @@
 **Wiki**
 - [[Home]]
-<br>
-
 - [[Class Options]]
 - [[Class Hints]]
 
