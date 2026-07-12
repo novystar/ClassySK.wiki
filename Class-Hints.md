@@ -17,8 +17,9 @@ set {_number} to {_gen}::getRandom()
 As a skripter you can easily tell what ``{_gen}`` is supposed to be, since you just set it on the previous line. But ClassySK has no idea until the expression actually runs, which can create issues when you want to plug a method call into other expressions and functions, since the type/plurality information is unknown.
 <br>
 
-It tries it's best to work out what method it should be targeting, and should hopefully play nice in most cases. But in the event that you have identical method signatures across multiple classes, it can't know for certain what type and plurality to report so it falls back on safe values which dont play well with many expressions.
+In practice, the addon tries it's best to work out what method it should be targeting, and should play nice in most cases. But in the event that you have identical method signatures across multiple classes, it can't know for certain what type and plurality to report so it falls back on safe values which dont play well with many expressions.
 <br>
+#
 
 Class hints are designed to help with this, you can optionally include the target class name to hint to the parser what class it should be checking.
 ```vb
