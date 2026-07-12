@@ -22,7 +22,7 @@ In practice, the addon tries it's best to work out what method it should be targ
 
 #
 
-Class hints are designed to help with this, you can optionally include the target class name to hint to the parser what class it should be checking.
+Class hints are designed to help with this. You can optionally include the target class name to hint to the parser what class it should be checking.
 ```vb
 return {_gen}<RandomGenerator>::getRandom()
 ```
