@@ -28,7 +28,7 @@ return {_gen}<RandomGenerator>::getRandom()
 ```
 <br>
 
-You can also do the opposite by leaving the class name empty to bypass the signature guessing stage and force runtime validation. This is intended behavior designed to help with debugging, since it assures consistent behavior and direct field access when the instance signature doesn't match the class.
+You can also do the opposite by leaving the class name empty to bypass the signature guessing stage and force runtime validation. This behavior is intended to help with debugging, since it assures consistent behavior and direct field access when the instance signature doesn't match the class.
 ```vb
 set {_number} to {_gen}<>::getRandom()
 ```
