@@ -14,7 +14,7 @@ set {_gen} to new instance of RandomGenerator:
 
 set {_number} to {_gen}::getRandom()
 ```
-As a skripter you can easily tell what ``{_gen}`` is supposed to be, since you just set it on the previous line. But ClassySK has no idea until the expression actually runs, which can create issues when you want to plug a method call into other expressions and functions, since the type/plurality information is unknown.
+As a skripter, you can easily tell what ``{_gen}`` is supposed to be since you just set it on the previous line. But ClassySK has no idea until the expression actually runs which can create issues when you want to plug a method call into other expressions and functions since the type/plurality information is unknown.
 <br>
 
 In practice, the addon can usually work out what method it should be targeting before it runs, and should play nice in most cases. But in the event that you have identical method signatures across multiple classes, it can't know for certain what type and plurality to report so it falls back on safe values which dont play well with many expressions.
