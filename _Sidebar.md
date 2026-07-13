@@ -9,5 +9,6 @@
 - [[Tutorials: Static vs Non-static|Tutorials:-Static-vs-Non‐static]]
 
 **Examples**
+- [[Examples: Smart Action Bar]]
 - [[Examples: Player Stats]]
 - [[Examples: Team System]]
