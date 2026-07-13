@@ -1,4 +1,4 @@
-A team class that keeps a registry of its own instances and auto updates the display prefix of new members
+A team class that keeps a registry of its own instances and auto updates the display prefix of new members. This example also demonstrates the use of a factory constructor method.
 ```vb
 class Team:
 	options:
