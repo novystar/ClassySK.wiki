@@ -1,5 +1,5 @@
 A smart action bar system that allows you to stack multiple elements
-```vb
+```ts
 class SmartActionBar:
 	public player: player
 	public refreshRate: integer = 1
