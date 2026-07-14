@@ -20,15 +20,15 @@ Fields are part of the class and can hold data, they accept a specified type and
 Here is an example of a field
 
 ```vb
-class Team:
-    public members: players
+class Example:
+    public counter: integer
 ```
 The ``public`` modifier means we can access this field from anywhere (more on this later).
 
 Now we can access the field like this:
 ```vb
-set {_team} to new instance of Team
-add player to {_team}::members
+set {_instance} to new instance of Example
+increase {_instance}::counter by 1
 ```
 
 We can also assign a default value to the field like this:
