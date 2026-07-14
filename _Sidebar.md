@@ -11,4 +11,3 @@
 **Examples**
 - [[Examples: Smart Action Bar]]
 - [[Examples: Player Stats]]
-- [[Examples: Team System]]
