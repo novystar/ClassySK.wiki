@@ -6,8 +6,7 @@ class Example:
     public static exampleMethod():
         broadcast "i dont belong to any instance!"
 ```
-To access a static field/method you need to refer to the class directly as they are not accessible from any particular instance. Since static access is literal, the full method is evaluated at parse time.
-
+To access a static field/method you need to refer to the class directly as they are not accessible from any particular instance.
 ```vb
 set Example::exampleField to 1
 Example::exampleMethod()
