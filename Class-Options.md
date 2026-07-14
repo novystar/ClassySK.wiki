@@ -9,7 +9,7 @@ class Example:
 
 ``strict signature enforcement`` Defines how aggressively illegal fields should be cleaned up when the class structure is updated:
 - ``true`` fields that cannot convert to their new signature are reset, losing data but strictly adhering to the class structure
-- ``false (default)`` fields that cannot convert into the new signature will be left alone. No data will be lost.
+- ``false (default)`` fields that cannot convert into the new signature will be left alone. No data will be lost but the older signature will remain for that instance (until the field is reset)
 
 #
 ``external creation`` Defines where an instance of the class can be created using the ``new instance of <class>`` expression:
