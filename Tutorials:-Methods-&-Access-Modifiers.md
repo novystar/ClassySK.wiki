@@ -29,7 +29,7 @@ class Example:
         broadcast "i can only be accessed internally!"
 ```
 
-This brings us onto the ``self`` or ``this instance`` expression; it's only available in methods and refers to the current class instance from whatever method is running it. This means your code may behave differently depending on what instance is running it.
+This brings us onto the ``self`` expression; it's only available in methods and refers to the current class instance from whatever method is running it. This means your code may behave differently depending on what instance is running it.
 ```vb
 class BanEntry:
     private dateIssued: date
