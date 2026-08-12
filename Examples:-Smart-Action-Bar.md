@@ -7,7 +7,7 @@ class SmartActionBar:
 	private isActive: boolean = false
 	private values: strings
 
-	public static get(p: player) :: class instance:
+	public static get(p: player) :: SmartActionBar instance:
 		if {-smartActionBar::%{_p}%} is not set:
 			set {-smartActionBar::%{_p}%} to new instance of SmartActionBar:
 				player: {_p}
