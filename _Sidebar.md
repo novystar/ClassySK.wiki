@@ -1,6 +1,7 @@
 **Wiki**
 - [[Home]]
 - [[Class Hints]]
+- [[Modifier Reference]]
 
 **Tutorials**
 - [[Tutorials: Classes & Fields]]
