@@ -58,4 +58,4 @@ Constant fields can only be defined as default values or in the new instance sec
 ### ``final``
 Applicable to: ``Classes``, ``Methods``
 
-Final methods cannot be extended by inheritors, regardless of access type. Final classes can't be extended at all.
+Final methods cannot be overridden by inheritors, regardless of access type. Final classes can't be extended at all.
