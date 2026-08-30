@@ -1,6 +1,6 @@
 
 > [!NOTE]
-> Some of this info is from an [upcoming PR](https://github.com/novystar/ClassySK/pull/5) that adds inheritance. As this is nearing completion I've decided to write some docs.
+> Some of this info is from an [upcoming PR](https://github.com/novystar/ClassySK/pull/5) that adds inheritance. As this is nearing completion, I've decided to write some docs.
 > So some of the information here isn't relevant to current releases.
 
 #
