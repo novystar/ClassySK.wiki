@@ -42,9 +42,9 @@ When extending a class, use this keyword to specify methods you want to override
 #
 
 ### ``abstract``
-Applicable to: ``Methods``
+Applicable to: ``Classes``, ``Methods``
 
-An abstract method is one that has been left unimplemented and should be overridden by future inheritors. You have to re-declare the abstract method on the new class if it should not be implemented yet. Classes containing unimplemented abstract methods can't have new instances created directly. But you can implement the methods as an anonymous class from the new instance section.
+If a class is marked 'abstract', it's method can be implemented anonymously. It may also contain abstract methods which must be implemented by any future inheritors.
 
 #
 
