@@ -1,5 +1,5 @@
 > [!WARNING]
-> Class hints will be removed in the next update.
+> Class hints will be removed in the next update as they will be made 90% redundant and massively increase parse complexity.
 
 
 Take this example:
