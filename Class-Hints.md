@@ -1,3 +1,7 @@
+> [!WARNING]
+> Class hints will be removed in the next update.
+
+
 Take this example:
 ```vb
 class RandomGenerator:
