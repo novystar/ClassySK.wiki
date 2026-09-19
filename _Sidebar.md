@@ -1,6 +1,5 @@
 **Wiki**
 - [[Home]]
-- [[Class Hints]] [Deprecated]
 - [[Modifier Reference]]
 
 **Tutorials**
