@@ -28,7 +28,7 @@ class BuffZombie extends ZombieEnemy:
 
 ```
 
-Now when we wanna do something with either object we dont need to care about specifics, just accept a ZombieEnemy and treat it as such. Nothing in the function itself needs to change to account for the new ``BuffZombie`` variant.
+Now when we wanna do something with either object, we dont need to care about specifics. Just accept a ZombieEnemy and treat it as such. Nothing in the function itself needs to change to account for the new ``BuffZombie`` variant.
 ```ts
 function spawnZombie(zombie: ZombieEnemy instance):
     set {_location} to pickLocation({@world})
