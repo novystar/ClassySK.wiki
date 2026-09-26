@@ -44,7 +44,7 @@ When extending a class, use this keyword to specify methods you want to override
 ### ``abstract``
 Applicable to: ``Classes``, ``Methods``
 
-If a class is marked 'abstract', it's method can be implemented anonymously. It may also contain abstract methods which must be implemented by any future inheritors.
+If a class is marked 'abstract', its methods can be implemented anonymously. It may also contain abstract methods which must be implemented by any future inheritors.
 
 #
 
