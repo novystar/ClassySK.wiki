@@ -9,6 +9,7 @@ class ExampleClass:
 Creating an instance of a class
 ```vb
 set {_myInstance} to new instance of ExampleClass
+set {_myInstance} to new ExampleClass
 ```
 <br>
 
