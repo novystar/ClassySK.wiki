@@ -36,4 +36,4 @@ Imagine this in the context of a large server, with dozens of different enemy ty
 
 ### Language specific details
 
-In ClassySK, all non-static fields/methods are inherited when extending a class, if you want to override a method you must mark it with ``override``. If you try to mask a field by declaring one with the same name on a subclass, you'll get an error. Anything labeled ``static`` is also not inherited.
+In ClassySK, all non-static fields/methods are inherited when extending a class, if you want to override a method you must mark it with ``override``. Unlike java, if you try to mask a field by declaring one with the same name on a subclass, you'll get an error. Anything labeled ``static`` is also not inherited.
