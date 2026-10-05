@@ -1,5 +1,3 @@
-## Inheritance!
-
 Inheritance is common in object oriented programming languages and ClassySK's inheritance is very similar to that of java and c#. Inheritance is a form of object level abstraction that allows you to override certain behaviors of a given object. This is most useful in large, open-ended apis where you want to easily add new features without changing 11 different files to account for the new thing.
 
 ### Overview with examples
