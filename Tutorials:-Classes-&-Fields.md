@@ -14,7 +14,7 @@ set {_myInstance} to new ExampleClass
 <br>
 
 > [!IMPORTANT]
-> Class names **must** be written in ``TitleCase`` when referenced in any syntax. This is a pattern level requirement so you may not get a descriptive error.
+> Class names <ins>must</ins> be written in ``TitleCase`` when referenced in any syntax. This is a pattern level requirement so you may not get a descriptive error.
 
 ### Fields?
 Fields are part of the class and can hold data, they accept a specified type and can optionally hold default values.
