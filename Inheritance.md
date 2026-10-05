@@ -18,10 +18,9 @@ class ZombieEnemy:
 class BuffZombie extends ZombieEnemy:
 
 	public override spawn(loc: location) :: entity:
-		spawn zombie at {_loc}:
-			set max health of zombie to 40
-			
-		return last spawned zombie
+		set {_zombie} to super::spawn({_loc})
+		set max health of {_zombie} to 40
+		return {_zombie}
 
 	public override getDamage(victim: entity) :: number:
 		return (random integer between 6 and 8)
