@@ -1,6 +1,7 @@
 **Wiki**
 - [[Home]]
 - [[Modifier Reference]]
+- [[Inheritance Overview]]
 
 **Tutorials**
 - [[Tutorials: Classes & Fields]]
