@@ -44,3 +44,6 @@ public method():
 override method():
 method():j
 ```
+
+> [!NOTE]
+> Methods will revert back to their non-overriden state when the server restarts for anonymous instances that were saved (fields will always be saved). If you need to keep implemented behavior between restarts use a concrete class instead. Anonymous classes are best suited for custom registries etc.
