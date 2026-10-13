@@ -2,6 +2,7 @@
 - [[Home]]
 - [[Modifier Reference]]
 - [[Inheritance Overview]]
+- [[Abstract & Anonymous]]
 
 **Tutorials**
 - [[Tutorials: Classes & Fields]]
