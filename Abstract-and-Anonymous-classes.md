@@ -10,11 +10,37 @@ class Pig extends Animal:
 ```
 
 Animal can't be created directly without its methods being implemented, but we can create an instance of ``Pig``.
-```ts
+```py
 set {_animal} to new Animal # error :(
 
 set {_pig} to new Pig
 {_pig}::makeNoise() # oink
 ```
 
-Now creating a whole class structure to extend this template can be annoying.
+Now creating a whole class structure to extend this template can be annoying. This is where anonymous classes can be useful. You can override any method on an abstract class within the ``new Class`` section itself. Note that methods will revert back to their non-overriden state when the server restarts for instances that were saved.
+
+```py
+set {_dog} to new Animal:
+    public override makeNoise():
+        broadcast "bark"
+
+{_dog}::makeNoise() # bark
+```
+This effectively creates a temporary subclass of Animal. You can also use local variables from the previous context within the anonymous methods.
+```ts
+set {_speed} to 5
+set {_arrow} to spectral arrow
+
+set {_bow} to new Weapon:
+    override use(p: player):
+        shoot {_arrow} from {_p} with speed {_speed}
+```
+
+Also note that the access and override keywords are optional since in the context of anonymous classes you can only do overrides. The access-type of anonymous methods also cannot be altered from the origin.
+```py
+# all of these are valid and mean the same
+public override method():
+public method():
+override method():
+method()
+```
