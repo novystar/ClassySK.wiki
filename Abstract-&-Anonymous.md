@@ -26,7 +26,7 @@ set {_dog} to new Animal:
 
 {_dog}::makeNoise() # bark
 ```
-You can also use local variables from the previous context within the anonymous methods, the state of which is saved once the instance is created.
+You can also use local variables from the previous context within anonymous methods, the state of which is saved once the instance is created.
 ```ts
 abstract class Weapon:
     public abstract use(p: player)
