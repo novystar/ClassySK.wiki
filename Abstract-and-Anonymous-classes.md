@@ -32,7 +32,7 @@ set {_speed} to 5
 set {_arrow} to spectral arrow
 
 set {_bow} to new Weapon:
-    override use(p: player):
+    public override use(p: player):
         shoot {_arrow} from {_p} with speed {_speed}
 ```
 
