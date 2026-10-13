@@ -54,6 +54,5 @@ method():
 ### Things to know
 - Methods will revert back to their non-overridden state when the server restarts for anonymous instances that were saved (fields will always be saved). If you need to keep implemented behavior between restarts use a concrete class instead. Anonymous classes are best suited for custom registries etc.
 - In anonymous classes, ``super`` targets the code from the abstract class you are implementing, not whatever that class may be extending since it behaves like a subclass.
-- Both abstract and concrete methods can be overridden anonymously, as long as it belongs to an abstract class.
-- You can't add new methods or fields from an anonymous class.
 - The access-type of anonymous methods cannot be altered from the origin, you'll get an error since it's impossible for the parser to predict.
+- Both abstract and concrete methods can be overridden anonymously, as long as the class is abstract. You can't add completely new methods or fields to an anonymous class.
