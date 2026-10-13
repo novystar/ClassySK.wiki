@@ -40,7 +40,7 @@ set {_bow} to new Weapon:
         shoot {_arrow} from {_p} with speed {_speed}
 ```
 
-The access and override keywords are optional in anonymous classes because only overrides are possible.
+The access and override keywords are optional in anonymous classes because only overrides are possible in this scenario, and because it might make your code less unnecessarily verbose. You may want to use different combinations depending on what information is important to somebody reading your code.
 ```py
 # all of these are valid and mean the same
 public override method():
