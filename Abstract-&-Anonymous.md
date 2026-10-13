@@ -39,8 +39,10 @@ set {_bow} to new Weapon:
     public override use(p: player):
         shoot {_arrow} from {_p} with speed {_speed}
 ```
-
-Also note that the access and override keywords are optional since in the context of anonymous classes you can only do overrides. The access-type of anonymous methods also cannot be altered from the origin.
+### Things to know
+- Methods will revert back to their non-overridden state when the server restarts for anonymous instances that were saved (fields will always be saved). If you need to keep implemented behavior between restarts use a concrete class instead. Anonymous classes are best suited for custom registries etc.
+- In anonymous classes, ``super`` targets the code from the abstract class you are implementing, not whatever that class may be extending since it behaves like a subclass.
+- The access and override keywords are optional in anonymous implementations because only overrides are possible. The access-type of anonymous methods also cannot be altered from the origin.
 ```py
 # all of these are valid and mean the same
 public override method():
@@ -48,7 +50,3 @@ public method():
 override method():
 method():
 ```
-
-### Things to know
-- Methods will revert back to their non-overridden state when the server restarts for anonymous instances that were saved (fields will always be saved). If you need to keep implemented behavior between restarts use a concrete class instead. Anonymous classes are best suited for custom registries etc.
-- In anonymous classes, ``super`` targets the code from the abstract class you are implementing, not whatever that class may be extending since it behaves like a subclass.
