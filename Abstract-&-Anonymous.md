@@ -31,13 +31,16 @@ You can also use local variables from the previous context within the anonymous 
 abstract class Weapon:
     public abstract use(p: player)
 ```
-```ts
+```py
 set {_speed} to 5
 set {_arrow} to spectral arrow
 
 set {_bow} to new Weapon:
     public override use(p: player):
         shoot {_arrow} from {_p} with speed {_speed}
+
+set {_speed} to 6 # does not affect the bow
+
 ```
 
 The access and override keywords are optional in anonymous classes because only overrides are possible in this scenario, and because it might make your code less unnecessarily verbose. You may want to use different combinations depending on what information is important to somebody reading your code.
