@@ -26,7 +26,7 @@ set {_dog} to new Animal:
 
 {_dog}::makeNoise() # bark
 ```
-This effectively creates a temporary subclass of Animal. You can also use local variables from the previous context within the anonymous methods.
+This effectively creates a temporary subclass of Animal. You can also use local variables from the previous context within the anonymous methods, the state of which are saved once the instance is created.
 ```ts
 set {_speed} to 5
 set {_arrow} to spectral arrow
