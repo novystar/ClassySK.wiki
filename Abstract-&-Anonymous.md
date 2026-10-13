@@ -17,7 +17,7 @@ set {_pig} to new Pig
 {_pig}::makeNoise() # oink
 ```
 
-Now creating a whole class structure to extend this template can be annoying which is where anonymous classes can be useful. You can override any method on an abstract class within the ``new Class`` section itself.
+Now creating a whole class structure to extend this template can be annoying which is where anonymous classes can be useful. You can override any method on an abstract class within the ``new Class`` section itself. This effectively creates a temporary subclass of Animal. 
 
 ```py
 set {_dog} to new Animal:
@@ -26,7 +26,11 @@ set {_dog} to new Animal:
 
 {_dog}::makeNoise() # bark
 ```
-This effectively creates a temporary subclass of Animal. You can also use local variables from the previous context within the anonymous methods, the state of which are saved once the instance is created.
+You can also use local variables from the previous context within the anonymous methods, the state of which are saved once the instance is created.
+```ts
+abstract class Weapon:
+    public abstract use(p: player)
+```
 ```ts
 set {_speed} to 5
 set {_arrow} to spectral arrow
