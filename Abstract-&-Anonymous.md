@@ -26,7 +26,7 @@ set {_dog} to new Animal:
 
 {_dog}::makeNoise() # bark
 ```
-You can also use local variables from the previous context within the anonymous methods, the state of which are saved once the instance is created.
+You can also use local variables from the previous context within the anonymous methods, the state of which is saved once the instance is created.
 ```ts
 abstract class Weapon:
     public abstract use(p: player)
@@ -50,5 +50,5 @@ method():
 ```
 
 ### Things to know
-- Methods will revert back to their non-overriden state when the server restarts for anonymous instances that were saved (fields will always be saved). If you need to keep implemented behavior between restarts use a concrete class instead. Anonymous classes are best suited for custom registries etc.
+- Methods will revert back to their non-overridden state when the server restarts for anonymous instances that were saved (fields will always be saved). If you need to keep implemented behavior between restarts use a concrete class instead. Anonymous classes are best suited for custom registries etc.
 - In anonymous classes, ``super`` targets the code from the abstract class you are implementing, not whatever that class may be extending since it behaves like a subclass.
