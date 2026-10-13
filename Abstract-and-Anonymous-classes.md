@@ -17,7 +17,7 @@ set {_pig} to new Pig
 {_pig}::makeNoise() # oink
 ```
 
-Now creating a whole class structure to extend this template can be annoying. This is where anonymous classes can be useful. You can override any method on an abstract class within the ``new Class`` section itself. Note that methods will revert back to their non-overriden state when the server restarts for instances that were saved.
+Now creating a whole class structure to extend this template can be annoying which is where anonymous classes can be useful. You can override any method on an abstract class within the ``new Class`` section itself. Note that methods will revert back to their non-overriden state when the server restarts for instances that were saved.
 
 ```py
 set {_dog} to new Animal:
